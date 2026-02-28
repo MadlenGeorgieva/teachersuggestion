@@ -1,14 +1,15 @@
 .gallery {
     position: relative;
-    width: 500px;
-    height: 800px;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
     margin: 20px auto;
     text-align: center;
 }
 
 .galleryImage {
-    width: 500px;
-    height: 800px;
+    width: 100%;
+    height: auto;
     border-radius: 8px;
     object-fit: cover;
 }
@@ -56,3 +57,4 @@
 .activeDot {
     background: #333;
 }
+
